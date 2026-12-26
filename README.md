@@ -57,7 +57,7 @@ Detailed experimental results, performance comparisons, and visualizations are a
 
 Developed as a collaborative academic deep learning project by:
 
-- **Amar Farshoukh**
+- **Amar Masalkhi Farshoukh**
 - **Aya Mrad**
 - **Zahraa Tarhini**
 
